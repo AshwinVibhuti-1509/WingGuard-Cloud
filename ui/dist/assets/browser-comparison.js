@@ -67,7 +67,7 @@ const table=(el,headers,rows)=>{el.replaceChildren();const head=el.createTHead()
 async function add(text,name,group,source){
  if(records.length>=60)throw Error("Maximum 60 recordings per session.");
  let data=null,error=null;try{data=analyse(text);}catch(e){error=e.message;}
- let hash=null;if(data){const canonical=text.split(/\r?\n/).map(s=>s.trim()).filter(s=>s.startsWith("BEGIN ")||s.startsWith("END ")||/^\d+\s*,/.test(s)).join("\n");hash=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(canonical)))).map(x=>x.toString(16).padStart(2,"0")).join("");if(records.some(r=>r.hash===hash))throw Error("Duplicate recording ignored.");}
+ let hash=null;if(data){const canonical=text.split(/\r?\n/).map(s=>s.trim()).filter(s=>/^\d+\s*,/.test(s)).map(s=>s.split(",").slice(0,2).map(Number).join(",")).join("\n");hash=Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(canonical)))).map(x=>x.toString(16).padStart(2,"0")).join("");if(records.some(r=>r.hash===hash))throw Error("Duplicate recording ignored.");}
  records.push({name,group,source,data,error,hash});render();
 }
 async function action(fn){if(busy)return;busy=true;for(const el of document.querySelectorAll("button,input,select"))el.disabled=true;try{await fn();}catch(e){msg(e.message);}finally{busy=false;for(const el of document.querySelectorAll("button,input,select"))el.disabled=false;}}
@@ -80,7 +80,7 @@ $("clear").onclick=()=>{if(!busy){records=[];render();msg("Session cleared. Orig
 function plot(canvas,kind){
  const ctx=canvas.getContext("2d"),w=canvas.width,h=canvas.height,l=75,r=w-24,t=25,b=h-48;ctx.fillStyle="#101b2b";ctx.fillRect(0,0,w,h);
  const entries=records.filter(x=>x.data&&x.data[kind].length), pts=entries.flatMap(x=>x.data[kind]);if(!pts.length){ctx.fillStyle="#b9cde1";ctx.font="16px system-ui";ctx.fillText("No eligible excited recordings",l,t+20);return;}
- const xmin=kind==="spec"?3:-.5,xmax=kind==="spec"?180:.75;let ymin=kind==="spec"?0:Math.min(...pts.map(p=>p[1])),ymax=Math.max(...pts.map(p=>p[1]));if(ymax<=ymin)ymax=ymin+.01;
+ const xmin=kind==="spec"?3:-.5,xmax=kind==="spec"?180:.75;let ymin=kind==="spec"?0:Infinity,ymax=-Infinity;for(const p of pts){if(kind!=="spec")ymin=Math.min(ymin,p[1]);ymax=Math.max(ymax,p[1]);}if(ymax<=ymin)ymax=ymin+.01;
  ctx.font="12px system-ui";ctx.fillStyle="#b9cde1";ctx.strokeStyle="#30465c";
  for(let j=0;j<=5;j++){let xx=l+(r-l)*j/5,yy=b-(b-t)*j/5;ctx.beginPath();ctx.moveTo(xx,t);ctx.lineTo(xx,b);ctx.moveTo(l,yy);ctx.lineTo(r,yy);ctx.stroke();ctx.fillText(fmt(xmin+(xmax-xmin)*j/5,2),xx-14,b+18);ctx.fillText(fmt(ymin+(ymax-ymin)*j/5,3),5,yy+4);}
  ctx.fillText(kind==="spec"?"Frequency (Hz)":"Time from first excitation (s)",w/2-65,h-10);ctx.fillText(kind==="spec"?"Amplitude (g)":"Dynamic acceleration (g)",l,14);
