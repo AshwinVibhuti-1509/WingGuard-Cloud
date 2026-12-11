@@ -1,0 +1,3 @@
+# Browser acquisition preview
+
+Separate passive CP210x Web Serial page. No server uploads or hardware routes. Close other serial clients. Connect, verify, select 100 Hz / stationary / 3 s and record. Export raw TXT; Local Studio retains established R5 analysis. Full-record Hann FFT is exploratory only. No experimental FRF or validated modal claim. Desktop Chrome/Edge and HTTPS required. Fresh identity/register validation and complete BEGIN/END with zero reported acquisition errors required. Browser hardware and Render deployment not verified. Parser and FFT synthetic checks passed in JavaScript (12 assertions); JS syntax checked. Original R5 and cloud server unchanged.
