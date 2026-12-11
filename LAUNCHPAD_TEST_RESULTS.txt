@@ -1,0 +1,8 @@
+WingGuard One-Link launchpad additions
+PASS: root landing page, studio page, CSS, JS, wing SVG, API health and recording library.
+PASS: library returns all 24 recordings.
+PASS: local download status and exact R5 ZIP response range; launcher ZIP response.
+PASS: unknown edition rejected; hardware capture endpoint not registered.
+PASS: public approval gate (403); after simulated approval, no private downloads or launcher are served.
+PASS: optional HTTPS external approved release redirect (test URL only).
+Tested via FastAPI TestClient on Linux. Browser end-to-end, Windows launch and actual Render deployment remain unverified. Original R5 archive copied byte-for-byte. See prior TEST_RESULTS.txt for earlier cloud analysis checks.

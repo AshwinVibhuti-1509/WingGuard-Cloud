@@ -1,0 +1,25 @@
+group,file,completion,frequency_use,candidate_hz,candidate_ratio,candidate_accepted,peak_hz,tap_time_s,response_use,peak_dynamic_g,rms_dynamic_g,background_rms_g,snr_peak,snr_rms,snr_rms_db
+Reference,Reference_20261211T134958_2f0d5f.txt,COMPLETE,no distinct tap-response peak (candidate 62.02 Hz rejected: ratio 3.52 < 6),62.0175,3.52473,False,,1.26993,used,1.43168,0.25386,0.00882026,162.317,28.7815,29.1823
+Reference,Reference_20261211T161730_e75416.txt,COMPLETE,no distinct tap-response peak (candidate 125.27 Hz rejected: ratio 3.76 < 6),125.274,3.7601,False,,6.37806,used,2.50628,0.429684,0.0100201,250.125,42.8822,32.6455
+Reference,Reference_20261211T162043_6485ac.txt,COMPLETE,no distinct tap-response peak (candidate 128.20 Hz rejected: ratio 4.25 < 6),128.202,4.2547,False,,1.56387,used,2.93839,0.539573,0.0103915,282.768,51.9245,34.3074
+Reference,Reference_20261211T162425_5f9f65.txt,COMPLETE,no distinct tap-response peak (candidate 153.49 Hz rejected: ratio 3.18 < 6),153.488,3.18253,False,,1.52769,used,4.82862,0.78694,0.0100745,479.291,78.1119,37.8543
+Reference,Reference_20261211T162448_782a86.txt,COMPLETE,no distinct tap-response peak,,0,False,,1.16405,used,11.5494,2.30381,0.00943811,1223.7,244.097,47.7512
+Reference,Reference_20261211T162513_4cd289.txt,COMPLETE,used,67.8472,6.65177,True,67.8472,1.84019,used,7.9277,1.37303,0.00867788,913.553,158.222,43.9853
+Reference,Reference_20261211T162530_fa6404.txt,COMPLETE,no distinct tap-response peak (candidate 67.89 Hz rejected: ratio 1.95 < 6),67.8878,1.94685,False,,1.59615,used,7.4486,1.55558,0.00971193,766.953,160.172,44.0917
+Reference,Reference_20261211T162551_77fc9b.txt,COMPLETE,no distinct tap-response peak (candidate 67.88 Hz rejected: ratio 5.79 < 6),67.8839,5.79004,False,,1.14475,used,7.18571,1.19729,0.0096733,742.839,123.772,41.8525
+Reference,Reference_20261211T162614_a14f45.txt,COMPLETE,no distinct tap-response peak (candidate 51.36 Hz rejected: ratio 2.96 < 6),51.3573,2.95503,False,,1.81099,used,8.40232,1.39657,0.00918843,914.445,151.992,43.6364
+Reference,Reference_20261211T163234_5f7fa2.txt,COMPLETE,no distinct tap-response peak (candidate 67.41 Hz rejected: ratio 4.44 < 6),67.4105,4.44207,False,,1.37692,used,8.01285,1.46456,0.010266,780.526,142.662,43.0861
+Reference,Reference_20261211T163259_509ed7.txt,COMPLETE,used,67.4165,6.81497,True,67.4165,1.76275,used,11.2762,1.74681,0.0119173,946.201,146.578,43.3214
+Modified,Modified_20261211T135053_cebfe4.txt,COMPLETE,no distinct tap-response peak (candidate 176.24 Hz rejected: ratio 2.27 < 6),176.244,2.27401,False,,2.14505,used,1.0952,0.200915,0.00972832,112.579,20.6526,26.2995
+Modified,Modified_20261211T161835_e6209e.txt,COMPLETE,no distinct tap-response peak (candidate 60.80 Hz rejected: ratio 4.19 < 6),60.7979,4.19187,False,,1.64899,used,0.148242,0.0208701,0.0107653,13.7704,1.93864,5.74996
+Modified,Modified_20261211T162110_894d43.txt,COMPLETE,no distinct tap-response peak (candidate 127.21 Hz rejected: ratio 2.43 < 6),127.214,2.43446,False,,1.19303,used,3.49584,0.537683,0.00975369,358.412,55.1261,34.8271
+Modified,Modified_20261211T162635_42aefc.txt,COMPLETE,used,139.839,6.04039,True,139.839,1.21579,used,8.23604,1.78186,0.00923158,892.159,193.018,45.712
+Modified,Modified_20261211T162653_c34166.txt,COMPLETE,no distinct tap-response peak (candidate 147.30 Hz rejected: ratio 2.09 < 6),147.299,2.09294,False,,1.44983,used,12.3971,1.90061,0.0084633,1464.81,224.571,47.0271
+Modified,Modified_20261211T162710_13a688.txt,COMPLETE,no distinct tap-response peak (candidate 136.12 Hz rejected: ratio 4.23 < 6),136.117,4.23205,False,,1.49163,used,8.29666,1.76657,0.00949981,873.349,185.958,45.3883
+Modified,Modified_20261211T162815_8f2973.txt,COMPLETE,no distinct tap-response peak (candidate 51.21 Hz rejected: ratio 3.97 < 6),51.2144,3.97223,False,,1.56471,used,8.04475,1.3469,0.0094223,853.799,142.948,43.1035
+Modified,Modified_20261211T162842_89dfc0.txt,COMPLETE,no distinct tap-response peak (candidate 137.29 Hz rejected: ratio 4.80 < 6),137.293,4.79966,False,,1.42793,used,6.84308,1.08569,0.00980328,698.04,110.747,40.8867
+Modified,Modified_20261211T162922_bd94c3.txt,COMPLETE,no distinct tap-response peak (candidate 179.87 Hz rejected: ratio 2.20 < 6),179.866,2.19925,False,,1.91855,used,9.90176,1.71724,0.00946874,1045.73,181.359,45.1708
+Modified,Modified_20261211T163001_417735.txt,COMPLETE,no distinct tap-response peak (candidate 138.61 Hz rejected: ratio 5.76 < 6),138.609,5.76064,False,,1.41326,used,7.10817,1.4262,0.0130741,543.682,109.086,40.7554
+Modified,Modified_20261211T163029_891240.txt,COMPLETE,no distinct tap-response peak (candidate 177.45 Hz rejected: ratio 1.40 < 6),177.45,1.39679,False,,1.06921,used,9.17837,1.57085,0.0111985,819.607,140.273,42.9395
+Modified,Modified_20261211T163121_7742f2.txt,COMPLETE,no distinct tap-response peak (candidate 137.95 Hz rejected: ratio 4.98 < 6),137.951,4.98002,False,,1.14499,used,4.00782,0.881778,0.00990159,404.765,89.0542,38.9931
+Modified,Modified_20261211T163208_dac1e0.txt,COMPLETE,used,51.039,7.34723,True,51.039,1.5893,used,6.67074,1.0339,0.00933177,714.842,110.794,40.8903

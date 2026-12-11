@@ -1,0 +1,9 @@
+.git
+.venv
+__pycache__
+**/__pycache__
+*.pyc
+TEST_RESULTS.txt
+
+Private-Windows-Downloads/
+*.capture_log.json

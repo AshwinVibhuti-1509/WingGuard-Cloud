@@ -1,0 +1,476 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WG-S01 proposed trial and experimental analysis summary contracts",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/Trial"
+    },
+    {
+      "$ref": "#/$defs/Analysis"
+    }
+  ],
+  "$defs": {
+    "Trial": {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "trial"
+        },
+        "schema_version": {
+          "const": "1.0"
+        },
+        "trial_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "setup_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "condition_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "stationary",
+            "tap",
+            "unknown"
+          ]
+        },
+        "route": {
+          "enum": [
+            "serial",
+            "import"
+          ]
+        },
+        "origin": {
+          "enum": [
+            "team_measured",
+            "historical",
+            "published",
+            "simulated",
+            "theoretical",
+            "unknown"
+          ]
+        },
+        "integrity": {
+          "enum": [
+            "verified_bundle",
+            "raw_hash_only",
+            "missing_evidence",
+            "mismatch",
+            "partial"
+          ]
+        },
+        "raw_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "raw_file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "original_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "capture_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "created_utc": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "operator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "parent_trial_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "profile": {
+          "enum": [
+            "WG3-1.0",
+            "historical_counts",
+            "declared_external"
+          ]
+        },
+        "units": {
+          "enum": [
+            "counts",
+            "m/s2"
+          ]
+        },
+        "sample_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "metadata_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "serial_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "stationary_trial_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "operator_attestation_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "trial_id",
+        "setup_id",
+        "condition_id",
+        "kind",
+        "route",
+        "origin",
+        "integrity",
+        "raw_sha256",
+        "raw_file",
+        "original_name",
+        "capture_id",
+        "created_utc",
+        "operator",
+        "parent_trial_id",
+        "profile",
+        "units",
+        "sample_count",
+        "metadata_ref",
+        "serial_ref",
+        "stationary_trial_id",
+        "operator_attestation_ref"
+      ],
+      "additionalProperties": false
+    },
+    "Analysis": {
+      "type": "object",
+      "properties": {
+        "record_type": {
+          "const": "analysis"
+        },
+        "schema_version": {
+          "const": "1.0"
+        },
+        "analysis_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "trial_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "raw_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "origin": {
+          "enum": [
+            "team_measured",
+            "historical",
+            "published",
+            "simulated",
+            "theoretical",
+            "unknown"
+          ]
+        },
+        "integrity": {
+          "enum": [
+            "verified_bundle",
+            "raw_hash_only",
+            "missing_evidence",
+            "mismatch",
+            "partial"
+          ]
+        },
+        "software": {
+          "type": "string",
+          "minLength": 1
+        },
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "axis": {
+              "type": "string",
+              "minLength": 1
+            },
+            "scale_basis": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fmax_hz": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "manual_event_s": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            }
+          },
+          "required": [
+            "axis",
+            "scale_basis",
+            "fmax_hz",
+            "manual_event_s"
+          ],
+          "additionalProperties": false
+        },
+        "metrics": {
+          "type": "object",
+          "properties": {
+            "sample_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "duration_s": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "fs_median_hz": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "fs_endpoint_hz": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "jitter_ratio": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "large_gaps": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "clipping": {
+              "enum": [
+                "pass",
+                "fail",
+                "review",
+                "unknown"
+              ]
+            },
+            "timing": {
+              "enum": [
+                "pass",
+                "fail",
+                "review",
+                "unknown"
+              ]
+            },
+            "event": {
+              "enum": [
+                "pass",
+                "fail",
+                "review",
+                "unknown"
+              ]
+            },
+            "decay": {
+              "enum": [
+                "pass",
+                "fail",
+                "review",
+                "unknown"
+              ]
+            }
+          },
+          "required": [
+            "sample_count",
+            "duration_s",
+            "fs_median_hz",
+            "fs_endpoint_hz",
+            "jitter_ratio",
+            "large_gaps",
+            "clipping",
+            "timing",
+            "event",
+            "decay"
+          ],
+          "additionalProperties": false
+        },
+        "eligibility": {
+          "enum": [
+            "diagnostic",
+            "qualified"
+          ]
+        },
+        "candidate_hz": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "qualified_fd_hz": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "zeta_envelope": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "exclusiveMaximum": 1
+        },
+        "zeta_decrement": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "exclusiveMaximum": 1
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "detail_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "record_type",
+        "schema_version",
+        "analysis_id",
+        "trial_id",
+        "raw_sha256",
+        "origin",
+        "integrity",
+        "software",
+        "parameters",
+        "metrics",
+        "eligibility",
+        "candidate_hz",
+        "qualified_fd_hz",
+        "zeta_envelope",
+        "zeta_decrement",
+        "reasons",
+        "detail_ref"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "eligibility": {
+                "const": "diagnostic"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "qualified_fd_hz": {
+                "type": "null"
+              },
+              "zeta_envelope": {
+                "type": "null"
+              },
+              "zeta_decrement": {
+                "type": "null"
+              },
+              "reasons": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "eligibility": {
+                "const": "qualified"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "origin": {
+                "const": "team_measured"
+              },
+              "integrity": {
+                "const": "verified_bundle"
+              },
+              "qualified_fd_hz": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "detail_ref": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

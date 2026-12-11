@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: wingguard-cloud
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    autoDeployTrigger: off
+    healthCheckPath: /healthz
+    envVars:
+      - key: WINGGUARD_PUBLIC_APPROVED
+        sync: false

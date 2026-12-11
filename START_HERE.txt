@@ -1,0 +1,7 @@
+WINGGUARD ONE-LINK LAUNCHPAD
+
+PRIVATE REVIEW: run START_CLOUD_REVIEW.cmd in this folder. It reuses your R5 Python environment; if prompted, enter the R5 folder containing .venv. Open http://127.0.0.1:8015/. Choose Launch Web Studio or Windows download. The Private-Windows-Downloads sibling folder is only served by localhost review, not the public application. R5 stays unchanged.
+
+PUBLIC DEPLOYMENT: this source candidate is separate from the private evaluation bundle. Team approval, privacy review and third-party licence notices must be completed before publication. Do not upload Private-Windows-Downloads, original R5, capture logs or private reports. The default public gate remains locked. Create a private source repository with this folder only, connect a Render Docker web service using the included blueprint, and set WINGGUARD_PUBLIC_APPROVED=YES only after approval. Set WINGGUARD_WINDOWS_RELEASE_URL to the HTTPS URL of a separately approved Windows release (for example a reviewed release asset). The landing page automatically shows that download when configured; otherwise it honestly says the release is not published. Do not link to the original private R5 archive publicly. The web studio cannot access visitors' USB hardware.
+
+This launchpad adds a portal to the existing API-tested recorded-only review. It does not produce a self-contained Windows EXE. The optional desktop launcher requires R5 to be installed. Use the original R5 for tomorrow's presentation.

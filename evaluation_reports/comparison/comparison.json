@@ -1,0 +1,234 @@
+{
+  "tool": "WingGuard Basic Prototype R4.1-final (2026-12-11)",
+  "simulation_recordings_used": 0,
+  "setup": "",
+  "mass_g": null,
+  "band_hz": [
+    3.0,
+    180.0
+  ],
+  "peak_ratio_threshold": 6.0,
+  "stats": {
+    "Reference": {
+      "n": 0,
+      "mean": null,
+      "sd": null,
+      "cv_pct": null,
+      "values": []
+    },
+    "Modified": {
+      "n": 0,
+      "mean": null,
+      "sd": null,
+      "cv_pct": null,
+      "values": []
+    }
+  },
+  "summary": null,
+  "notes": [
+    "Frequency statistics: not available. They need at least 2 recordings per condition whose spectral peak passes the acceptance threshold (peak/median >= 6); accepted: Reference 0, Modified 0. 5 + 5 recommended."
+  ],
+  "recordings": [
+    {
+      "group": "Reference",
+      "file": "Reference_20261211T134958_2f0d5f.txt",
+      "peak_hz": null,
+      "completion": "COMPLETE",
+      "use": "no distinct tap-response peak (candidate 62.02 Hz rejected: ratio 3.52 < 6)",
+      "frequency_use": "no distinct tap-response peak (candidate 62.02 Hz rejected: ratio 3.52 < 6)",
+      "response_use": "used",
+      "tap_time_s": 1.269934,
+      "candidate_hz": 62.0174644342829,
+      "candidate_ratio": 3.5247322517259736,
+      "candidate_accepted": false,
+      "axis": "z",
+      "rate_hz": 410.27059006247424,
+      "peak_dynamic_g": 1.4316794594594593,
+      "rms_dynamic_g": 0.25386013839234345,
+      "background_rms_g": 0.008820259831297474,
+      "snr_peak": 162.3171524243926,
+      "snr_rms": 28.78148073275073,
+      "snr_rms_db": 29.18226267006613
+    },
+    {
+      "group": "Modified",
+      "file": "Modified_20261211T135053_cebfe4.txt",
+      "peak_hz": null,
+      "completion": "COMPLETE",
+      "use": "no distinct tap-response peak (candidate 176.24 Hz rejected: ratio 2.27 < 6)",
+      "frequency_use": "no distinct tap-response peak (candidate 176.24 Hz rejected: ratio 2.27 < 6)",
+      "response_use": "used",
+      "tap_time_s": 2.1450489999999998,
+      "candidate_hz": 176.24364942010365,
+      "candidate_ratio": 2.274013642175077,
+      "candidate_accepted": false,
+      "axis": "z",
+      "rate_hz": 410.2369705198763,
+      "peak_dynamic_g": 1.0952043243243241,
+      "rms_dynamic_g": 0.200914912957104,
+      "background_rms_g": 0.009728319357239236,
+      "snr_peak": 112.57898554793417,
+      "snr_rms": 20.652581970142162,
+      "snr_rms_db": 26.299487091071647
+    }
+  ],
+  "qualified": false,
+  "response": {
+    "mode": "SINGLE-TRIAL DESCRIPTIVE COMPARISON",
+    "n": {
+      "Reference": 1,
+      "Modified": 1
+    },
+    "stats": {
+      "Reference": {
+        "peak_dynamic_g": {
+          "n": 1,
+          "mean": 1.4316794594594593,
+          "sd": null,
+          "values": [
+            1.4316794594594593
+          ]
+        },
+        "rms_dynamic_g": {
+          "n": 1,
+          "mean": 0.25386013839234345,
+          "sd": null,
+          "values": [
+            0.25386013839234345
+          ]
+        },
+        "background_rms_g": {
+          "n": 1,
+          "mean": 0.008820259831297474,
+          "sd": null,
+          "values": [
+            0.008820259831297474
+          ]
+        },
+        "snr_peak": {
+          "n": 1,
+          "mean": 162.3171524243926,
+          "sd": null,
+          "values": [
+            162.3171524243926
+          ]
+        },
+        "snr_rms": {
+          "n": 1,
+          "mean": 28.78148073275073,
+          "sd": null,
+          "values": [
+            28.78148073275073
+          ]
+        },
+        "snr_rms_db": {
+          "n": 1,
+          "mean": 29.18226267006613,
+          "sd": null,
+          "values": [
+            29.18226267006613
+          ]
+        }
+      },
+      "Modified": {
+        "peak_dynamic_g": {
+          "n": 1,
+          "mean": 1.0952043243243241,
+          "sd": null,
+          "values": [
+            1.0952043243243241
+          ]
+        },
+        "rms_dynamic_g": {
+          "n": 1,
+          "mean": 0.200914912957104,
+          "sd": null,
+          "values": [
+            0.200914912957104
+          ]
+        },
+        "background_rms_g": {
+          "n": 1,
+          "mean": 0.009728319357239236,
+          "sd": null,
+          "values": [
+            0.009728319357239236
+          ]
+        },
+        "snr_peak": {
+          "n": 1,
+          "mean": 112.57898554793417,
+          "sd": null,
+          "values": [
+            112.57898554793417
+          ]
+        },
+        "snr_rms": {
+          "n": 1,
+          "mean": 20.652581970142162,
+          "sd": null,
+          "values": [
+            20.652581970142162
+          ]
+        },
+        "snr_rms_db": {
+          "n": 1,
+          "mean": 26.299487091071647,
+          "sd": null,
+          "values": [
+            26.299487091071647
+          ]
+        }
+      }
+    },
+    "differences": {
+      "peak_dynamic_g": {
+        "reference": 1.4316794594594593,
+        "modified": 1.0952043243243241,
+        "difference": -0.33647513513513516,
+        "difference_pct": -23.50212772223286
+      },
+      "rms_dynamic_g": {
+        "reference": 0.25386013839234345,
+        "modified": 0.200914912957104,
+        "difference": -0.05294522543523944,
+        "difference_pct": -20.856061046264795
+      },
+      "background_rms_g": {
+        "reference": 0.008820259831297474,
+        "modified": 0.009728319357239236,
+        "difference": 0.0009080595259417616,
+        "difference_pct": 10.295156189386143
+      },
+      "snr_peak": {
+        "reference": 162.3171524243926,
+        "modified": 112.57898554793417,
+        "difference": -49.73816687645842,
+        "difference_pct": -30.642582212392174
+      },
+      "snr_rms": {
+        "reference": 28.78148073275073,
+        "modified": 20.652581970142162,
+        "difference": -8.128898762608568,
+        "difference_pct": -28.24350434951255
+      },
+      "snr_rms_db": {
+        "reference": 29.18226267006613,
+        "modified": 26.299487091071647,
+        "difference": -2.882775578994483,
+        "difference_pct": null
+      }
+    },
+    "notes": [
+      "ONE trial per condition: these are single measurements side by side. The trial-to-trial spread is unknown, so no statistical comparison or conclusion is possible.",
+      "Tap strength was neither controlled nor measured (hand excitation, no force sensor). Peak and RMS acceleration grow with how hard the wing was struck, so an amplitude difference between Reference and Modified may come from the excitation itself rather than from the added mass.",
+      "Definitions: excitation = first detected tap; response window = 0.25 s from the excitation; baseline = -0.5 to -0.05 s before it; dynamic acceleration = selected axis minus the baseline mean; background RMS = RMS of the baseline about its mean; SNR = response metric / background RMS.",
+      "No calibrated force, validated natural frequency, structural damage or safety conclusion."
+    ],
+    "window_s": 0.25,
+    "baseline_window_s": [
+      -0.5,
+      -0.05
+    ]
+  }
+}

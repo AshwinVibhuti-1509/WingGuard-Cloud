@@ -1,0 +1,92 @@
+{
+  "status": "COMPLETE - issues noted",
+  "completion": "COMPLETE",
+  "warnings": [
+    "No distinct spectral peak in the band: the strongest candidate, 67.89 Hz, has a peak/median ratio of 1.95, below the acceptance threshold of 6. It is shown as a REJECTED candidate only."
+  ],
+  "samples": 3200,
+  "expected": 3200,
+  "axis": "z",
+  "declared_rate_hz": 400.0,
+  "rate_hz": 409.72478380261487,
+  "median_rate_hz": 393.85584875927447,
+  "duration_s": 7.8076799999999995,
+  "peak_hz": null,
+  "peak_ratio": 1.9468521684058842,
+  "peak_basis": "tap response (from the first detected tap)",
+  "taps_detected": 2,
+  "tap_time_s": 1.596153,
+  "noise_counts": 1.482600001,
+  "mean_g": 0.9089010937499999,
+  "firmware": "WingGuard I2C DAQ 2.0",
+  "sensor_found": true,
+  "firmware_rate_hz": 409.725,
+  "registers": {
+    "DEVID": "0xE5",
+    "BW_RATE": "0x0C",
+    "DATA_FORMAT": "0x0B",
+    "POWER_CTL": "0x08",
+    "FIFO_CTL": "0x00",
+    "INT_ENABLE": "0x80",
+    "INT_MAP": "0x00"
+  },
+  "daq_errors": [],
+  "format": "5-column (time_us,accel_counts,ax,ay,az): I2C DAQ 2.0 or WG3",
+  "end_line": {
+    "samples": "3200",
+    "lost": "0",
+    "overrun": "0",
+    "errors": "0",
+    "duration_us": "7807680",
+    "measured_hz": "409.725",
+    "stopped": "0"
+  },
+  "begin_line": {
+    "rate": "400",
+    "seconds": "8",
+    "axis": "z",
+    "sensor": "adxl345",
+    "bus": "i2c",
+    "addr": "0x53",
+    "bw_rate": "0x0C",
+    "data_format": "0x0B",
+    "power_ctl": "0x08"
+  },
+  "usable_for_comparison": false,
+  "simulation": false,
+  "candidate_hz": 67.8877536474903,
+  "peak_accepted": false,
+  "peak_ratio_threshold": 6.0,
+  "timing_ok": true,
+  "clipped": false,
+  "response": {
+    "available": true,
+    "tap_time_s": 1.596153,
+    "window_s": 0.25,
+    "baseline_window_s": [
+      -0.5,
+      -0.05
+    ],
+    "baseline_samples": 184,
+    "response_samples": 103,
+    "baseline_complete": true,
+    "baseline_mean_g": 0.9052027173913042,
+    "background_rms_g": 0.009711934791708258,
+    "peak_dynamic_g": 7.448597282608695,
+    "rms_dynamic_g": 1.5555810736167217,
+    "snr_peak": 766.9529751134729,
+    "snr_rms": 160.17210854265903,
+    "snr_rms_db": 44.0917378553629
+  },
+  "origin": "LEGACY_DIAGNOSTIC",
+  "qualified": false,
+  "source": "Reference_20261211T162530_fa6404.txt",
+  "raw_sha256": "81aafde33e49ef156a65287afeb1a65b4462ef9333f7b1808de18c304bad8309",
+  "provenance": "USER-SUPPLIED OR CAPTURED RECORD - UNVERIFIED",
+  "tool": "WingGuard Basic Prototype R4.1-final (2026-12-11)",
+  "band_hz": [
+    3.0,
+    180.0
+  ],
+  "capture_log": null
+}

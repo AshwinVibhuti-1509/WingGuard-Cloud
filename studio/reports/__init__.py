@@ -1,0 +1,1 @@
+"""Atomic offline report publication."""

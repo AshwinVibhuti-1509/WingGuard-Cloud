@@ -1,0 +1,218 @@
+[
+  {
+    "id": "recordings/Reference/Reference_20261211T134958_2f0d5f.txt",
+    "sha256": "d3cbeb6e8b1177dea10a6b573f198b4d9cfe3bf9856822d6a04d423fcd700325",
+    "group": "Reference",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "f9e834ffd678d1c39a78ea6f959e23351499bba0057762bb89f7fc2b4da62870",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Reference/Reference_20261211T161730_e75416.txt",
+    "sha256": "36110b59703c53a28c088715290241393b065fa692945ea205be19c9963823d2",
+    "group": "Reference",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "92d5f78ddac703b37e2ec283648f9aee1a37e3ce0326fe86e71c1c1d7659baa4",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Reference/Reference_20261211T162043_6485ac.txt",
+    "sha256": "d02f03a26a5b8fe2c494087591cfe64ed112c9fe967f131c97b49382528637ad",
+    "group": "Reference",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "31aa9ba40d1d3d5b77d565c290be26957370b9ed22d11ecd74e0c9f6c6c51ddb",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Reference/Reference_20261211T162425_5f9f65.txt",
+    "sha256": "ba66389fc3f11ecfd618d9084b7d3ee32a5a876d57573475fbcabbe693e439a5",
+    "group": "Reference",
+    "taps": 2,
+    "accepted": false,
+    "sanitized_sha256": "923eb4d229684e4401a25d27ff72fe0427604470b12543eb25cf3cc4fa603115",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Reference/Reference_20261211T162448_782a86.txt",
+    "sha256": "9af316c825509a86df538aabdc955256e9b2e913a5e54bcae831e7623788c7ba",
+    "group": "Reference",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "7c9fde8cbaa742e39454c83bce01ef4822d27bfc91dbe63e03a4ed2370d9f584",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Reference/Reference_20261211T162513_4cd289.txt",
+    "sha256": "50cca09b5646905cfe89e93e41e2c951964c119ac73aa34d735a0c3a6043ecd9",
+    "group": "Reference",
+    "taps": 1,
+    "accepted": true,
+    "sanitized_sha256": "3583c7e7881a92f367b722f23e5099433d037eff9febf752fe5821872fb8e63a",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Reference/Reference_20261211T162530_fa6404.txt",
+    "sha256": "e5b89da4331ef4421fca5b5e70abae89b07be862c026878178bc92238a35ec75",
+    "group": "Reference",
+    "taps": 2,
+    "accepted": false,
+    "sanitized_sha256": "81aafde33e49ef156a65287afeb1a65b4462ef9333f7b1808de18c304bad8309",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Reference/Reference_20261211T162551_77fc9b.txt",
+    "sha256": "22f1e6543303f76847695041de255de27cb1200e91f2f7c818e8105ac92c485e",
+    "group": "Reference",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "0f64e44fb205e4acaea757820ddd07f029c085769a69a085423e6b308f016aa3",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Reference/Reference_20261211T162614_a14f45.txt",
+    "sha256": "b0c93bf0ea73e02a224a6146fe74f3e55f6668ec64df1a4997cef765586fdcb9",
+    "group": "Reference",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "9b6a6681edb025d4e44f1b502a83d7819b75b6032dd5bc801eaaa9b82d2ddfcb",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Reference/Reference_20261211T163234_5f7fa2.txt",
+    "sha256": "f9ce467bc2d04560d0af61b002142faa60b0368e0a60345050516be66e2e978a",
+    "group": "Reference",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "638370e08c637e0ff242e5995357578ef35574dff5ef5f699cb7c9ec09a8a400",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Reference/Reference_20261211T163259_509ed7.txt",
+    "sha256": "b53c81cf565cc6cc3b63c6a1ea28415f4219f99af9517a5c2580104165524520",
+    "group": "Reference",
+    "taps": 2,
+    "accepted": true,
+    "sanitized_sha256": "503851ed3611170d8910b62669aceec8a99778563b2805037ec0ef4427a3b4c8",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Modified/Modified_20261211T135053_cebfe4.txt",
+    "sha256": "3c855bf3c93744f9c735d98a82869cce15a6cd4f28e6539f586b8377be374557",
+    "group": "Modified",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "05b082690425ff97a09897a04734d0e1aedb874f7ae9724b239debd95469105b",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Modified/Modified_20261211T161835_e6209e.txt",
+    "sha256": "c6124dbecbedd65dccaa5af8e13ac41ef6b90d56e70498df0212515a9508ade1",
+    "group": "Modified",
+    "taps": 2,
+    "accepted": false,
+    "sanitized_sha256": "869faa088b845c4e9fb62c346ac5a1999038513c3e83efbdf7d5010888678204",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Modified/Modified_20261211T162110_894d43.txt",
+    "sha256": "c10b06618caaac63b18ea5fdac19db8cea7e1215f57a1427c5e4db0a839d3b43",
+    "group": "Modified",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "e1d93d26392852f4bbdaadd0fbff242bc14a9f98ab5f48fb3783eae46b8df5dd",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Modified/Modified_20261211T162635_42aefc.txt",
+    "sha256": "bb4f0fa494ba7f458509c0f8cbd42625a92c8d835942dac35a6b001a08e78900",
+    "group": "Modified",
+    "taps": 1,
+    "accepted": true,
+    "sanitized_sha256": "b01095c3b635f2a54bf43b2d77a459e10686c984cea15786163f8b8f7ba753de",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Modified/Modified_20261211T162653_c34166.txt",
+    "sha256": "76a24b544439eb94639b551326c54d5ac7fb446fb2dd63247f8f79d566cba418",
+    "group": "Modified",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "f97134f902975690f3213b00fb7aedb8c5d1d8f5e09d334ccb6a825637c7932a",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Modified/Modified_20261211T162710_13a688.txt",
+    "sha256": "119c2b41093cb5373135065a590b378e7efabedecc2391015a22ec1aa8b12b01",
+    "group": "Modified",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "ec9b6ea225d3eb52037c91ac1fb5c5f0a4f55c37e8373aa634e97978d1949bf6",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Modified/Modified_20261211T162815_8f2973.txt",
+    "sha256": "ed265f2f5a26a1f8a019f0e8ac67937f9417828f861411239c77032a685a0919",
+    "group": "Modified",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "bac42d224f83cc3cedbec7c664c87b8274210e2a9580b8e0166bde4835508d6b",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Modified/Modified_20261211T162842_89dfc0.txt",
+    "sha256": "0e6c0579e4d8320a5101ce87bce9b377f3d13100319cc38e0f55456cb6b5640e",
+    "group": "Modified",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "7febaaa3271fe832c27f8148f22a7f6bfd1fb3ffa85be119114e14956aba6c70",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Modified/Modified_20261211T162922_bd94c3.txt",
+    "sha256": "530324148f8455982ef6b6f8e6c64cf471219ad0b44045ce89fedc692f758991",
+    "group": "Modified",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "21217005b5b5ea89631ca3919eaa1a68935edec37de132dff24a8f35acf47d42",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Modified/Modified_20261211T163001_417735.txt",
+    "sha256": "4abd860e9452595521d2952605c9404db6a7649cf5e603b2ad4a7c147d26c285",
+    "group": "Modified",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "21612b3f380149136463caec30c2f92760819014c39b2c1a406bb1dbd67a97ad",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Modified/Modified_20261211T163029_891240.txt",
+    "sha256": "3adc889b30cd8c29bae42d648315c4585a1d9c71d6caf80005b9f71cb6188cc1",
+    "group": "Modified",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "2a38e69b35d1dc8292c2ed0ba68434ce43696ce528ef490012e9385bd4496018",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Modified/Modified_20261211T163121_7742f2.txt",
+    "sha256": "4ea2cd79755029f1369f3eb83a0466436681dcf270bc64bbc508a60646e93ae0",
+    "group": "Modified",
+    "taps": 1,
+    "accepted": false,
+    "sanitized_sha256": "d3b248d20e3a1d702ccc0bcdd4521db57b95c25a0b63dfa2a152c122330e8ca2",
+    "rows": 3200
+  },
+  {
+    "id": "recordings/Modified/Modified_20261211T163208_dac1e0.txt",
+    "sha256": "7f1d1209eb1fbe92730a47e507bbd0ef00bed00cf48541ea646d730305fbbc3a",
+    "group": "Modified",
+    "taps": 1,
+    "accepted": true,
+    "sanitized_sha256": "5fac887e69785f66e8dd631953d0d76bb3beadab6be945a0aaab70ed2b64531d",
+    "rows": 3200
+  }
+]
