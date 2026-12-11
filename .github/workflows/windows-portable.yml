@@ -1,0 +1,34 @@
+name: Windows portable candidate
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'desktop/**'
+      - '.github/workflows/windows-portable.yml'
+permissions:
+  contents: read
+concurrency:
+  group: wingguard-windows-portable
+  cancel-in-progress: false
+jobs:
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - name: Build pinned R5 portable and smoke-test frozen executable
+        run: python desktop/build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: WingGuard-Windows-x64-Portable
+          path: |
+            desktop-build/WingGuard-Windows-x64-Portable.zip
+            desktop-build/portable-sha256.txt
+            desktop-build/desktop-smoke.json
+          if-no-files-found: error
+          retention-days: 3

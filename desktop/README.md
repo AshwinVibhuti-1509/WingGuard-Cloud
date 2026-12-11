@@ -1,0 +1,7 @@
+# WingGuard R5 Windows portable candidate
+
+This is an independent packaging layer, not a rewrite. The build downloads the published v1.0.0 sanitized local R5 ZIP, verifies its pinned SHA-256, installs its bundled Windows wheels in a separate virtual environment, and freezes the existing engine with PyInstaller in one-directory mode. Do not copy the EXE out of its accompanying folder.
+
+The native controller starts a loopback-only backend, opens Studio in an Edge/Chrome app window (default browser fallback), stores recordings/reports in %LOCALAPPDATA%\\WingGuard\\R5 and shuts down the engine on close. No Python installation is required by the packaged application. The runner verifies frozen HTTP startup, all 24 original recordings, the accepted frequency means, report export, geometry and cross-origin rejection. It cannot certify a physical sensor or GUI interaction.
+
+Build via Actions > Windows portable candidate > Run workflow, or on Windows with Python 3.12: python desktop/build.py. The workflow creates a short-lived artifact; it does not replace the public v1.0.0 ZIP, publish an unsigned binary, change the firmware, or deploy Render. After actual Windows UI and passive hardware tests and team/privacy/licensing review, attach the portable ZIP to a release and set WINGGUARD_WINDOWS_RELEASE_URL to its verified direct download URL. License texts from installed packages are gathered for review, not a blanket redistribution approval. No installer or code-signing certificate is included.
