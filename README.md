@@ -46,12 +46,10 @@ See the [browser acquisition preview](BROWSER_ACQUISITION_PREVIEW.md) and [brows
 
 | Contributor | Responsibility |
 |---|---|
-| Ashwin Vibhuti | Software development, implementation and integration |
-| Siddhant Patil | Hardware contribution |
-| Yuvraj Singh Saini | Hardware contribution |
-| Pranav Potdar | Hardware contribution |
+| Ashwin Vibhuti | Sole student software developer; AI-assisted implementation, integration and software review, including Claude-assisted fixes |
+| Siddhant Patil, Yuvraj Singh Saini and Pranav Potdar | Collective non-software contributions: physical assembly, material acquisition, shop visits and experiment logistics |
 
-An academic team project with distinct hardware and software responsibilities. Individual hardware tasks are not attributed without further confirmation.
+An academic team project with distinct hardware and software responsibilities. The maintainer reports that teammates consented to portfolio sharing. No individual hardware task allocation is inferred. Separate data/privacy, deployment and third-party licensing gates remain in place.
 
 ## Release and data boundaries
 
